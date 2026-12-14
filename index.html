@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adil Lagrou</title>
+<meta name="description" content="Adil Lagrou, PhD student in Computer Engineering at Polytechnique Montréal and Mila, working on digital twin interoperability and semantic federation.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111418);--ink:light-dark(#1c1f24,#e6e7ea);--mut:light-dark(#5f6670,#9da3ad);--line:light-dark(#e6e8ec,#272b33);--soft:light-dark(#f4f6f9,#181c22);--link:light-dark(#0b5cad,#7cb6ee);--acc:light-dark(#0b5cad,#7cb6ee)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Inter,system-ui,sans-serif;overflow-x:clip}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+a{color:var(--link);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:820px;margin:0 auto;padding:0 20px}
+h2{font-size:24px;font-weight:700;margin:64px 0 18px}
+h3{font-size:17px;font-weight:600;margin:0}
+p{margin:0 0 14px}
+.mut{color:var(--mut)}
+.scroll{overflow-x:auto}
+.rv{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<style>
+#bar{position:fixed;top:0;left:0;height:2px;width:0;background:var(--acc);z-index:10}
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:20px;height:60px}
+nav b{font-weight:700;white-space:nowrap;color:var(--ink)}
+nav .scroll{display:flex;gap:22px;margin-left:auto;font-size:15px}
+nav .scroll a{position:relative;color:var(--mut);white-space:nowrap;padding:10px 0}
+nav .scroll a::after{content:"";position:absolute;left:0;right:0;bottom:4px;height:2px;background:var(--acc);transform:scaleX(0);transition:transform .25s}
+nav .scroll a:hover,nav .scroll a.on{color:var(--ink);text-decoration:none}
+nav .scroll a.on::after{transform:scaleX(1)}
+</style>
+<div id="bar"></div>
+<nav><div class="wrap"><b>Adil Lagrou</b><div class="scroll"><a href="#about">About</a><a href="#news">News</a><a href="#publications">Publications</a><a href="#projects">Projects</a><a href="#background">Background</a><a href="#contact">Contact</a></div></div></nav>
+
+<style>
+.top{text-align:center;padding:56px 0 8px}
+.ring{width:172px;height:172px;margin:0 auto 22px;border-radius:50%;padding:5px;background:conic-gradient(from var(--a,0deg),var(--acc),transparent 40%,var(--acc) 70%,transparent);animation:spin 8s linear infinite}
+@property --a{syntax:'<angle>';inherits:false;initial-value:0deg}
+@keyframes spin{to{--a:360deg}}
+.photo{width:100%;height:100%;border-radius:50%;background:var(--soft);border:4px solid var(--bg);display:grid;place-items:center;font-size:44px;font-weight:600;color:var(--mut)}
+.top h1{font-size:34px;font-weight:700;margin:0 0 4px}
+.top .sub{color:var(--mut);margin:0 0 6px}
+.kw{height:26px;margin:0 0 20px;font-weight:600;color:var(--acc)}
+.kw span{display:inline-block;transition:opacity .35s,transform .35s}
+.kw span.out{opacity:0;transform:translateY(-8px)}
+.social{display:flex;justify-content:center;flex-wrap:wrap;gap:8px}
+.social a{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border:1px solid var(--line);border-radius:8px;color:var(--ink);font-size:14px;transition:border-color .2s,color .2s,transform .2s}
+.social a:hover{border-color:var(--acc);color:var(--acc);text-decoration:none;transform:translateY(-2px)}
+.ph{font-size:13px;margin-top:10px}
+</style>
+<main class="wrap">
+<section class="top">
+  <div class="ring"><div class="photo" aria-label="Profile photo placeholder">AL</div></div>
+  <h1>Adil Lagrou</h1>
+  <p class="sub">PhD Student in Computer Engineering · Polytechnique Montréal &amp; Mila</p>
+  <p class="kw" aria-live="polite"><span id="kw">Digital twin interoperability</span></p>
+  <div class="social"><a href="https://www.linkedin.com/in/adil-lagrou">LinkedIn</a><a href="mailto:theadil.lagrou@gmail.com">Email</a></div>
+</section>
+
+<section id="about" class="rv">
+  <h2>About</h2>
+  <p>I am a PhD student in Computer Engineering at Polytechnique Montréal and Mila, supervised by Prof. Bentley Oakes. My research focuses on digital twin interoperability and semantic federation: how twins built by different teams, on different tools, can work together without losing their meaning.</p>
+  <p>My thesis develops methods to generate formal behavioural contracts from digital twin ontologies and use them for conformance testing. I apply this work at Michelin through a Mitacs Accelerate internship, building an enterprise digital twin for forecast-based business decisions. My doctoral research is supported by an NSERC Impact+ Doctoral Research Training Award.</p>
+  <p>Before my PhD, I worked at Oracle as a software engineer on production machine learning for cash forecasting, and as a research assistant on LLM distillation for natural-language-to-SQL.</p>
+</section>
+
+<style>
+.yr{font-weight:700;font-size:18px;margin:22px 0 8px}
+.news{list-style:none;margin:0;padding:0;border-left:2px solid var(--line)}
+.news li{position:relative;display:grid;grid-template-columns:90px minmax(0,1fr);gap:12px;padding:8px 0 8px 20px;opacity:0;transform:translateX(-10px);transition:opacity .5s,transform .5s}
+.news.in li{opacity:1;transform:none}
+.news li::before{content:"";position:absolute;left:-6px;top:15px;width:10px;height:10px;border-radius:50%;background:var(--bg);border:2px solid var(--acc)}
+.news .d{color:var(--mut);font-size:14px;padding-top:2px}
+@media(max-width:520px){.news li{grid-template-columns:minmax(0,1fr);gap:0}}
+@media (prefers-reduced-motion:reduce){.news li{opacity:1;transform:none}}
+</style>
+<section id="news">
+  <h2 class="rv">News</h2>
+  <div class="yr">2026</div>
+  <ul class="news" id="newsList">
+    <li><span class="d">2026</span><span>Our paper <a href="https://arxiv.org/abs/2609.13071"><i>Involving before Evolving</i></a> received an award at EDTconf 2026.</span></li>
+    <li><span class="d">2026</span><span>Our journal paper on a closed-loop digital twin for permafrost thawing is forthcoming in <i>Advanced Engineering Informatics</i>.</span></li>
+    <li><span class="d">2026</span><span>Awarded an NSERC Impact+ Doctoral Research Training Award.</span></li>
+    <li><span class="d">May 2026</span><span>Started a Mitacs Accelerate research internship at Michelin as a Digital Twin &amp; AI Researcher.</span></li>
+    <li><span class="d">May 2026</span><span>Joined Polytechnique Montréal and Mila as a PhD student under Prof. Bentley Oakes.</span></li>
+  </ul>
+</section>
+
+<style>
+.pub{padding:18px 16px;margin:0 -16px;border-radius:10px;transition:background .2s}
+.pub:hover{background:var(--soft)}
+.pub .meta{font-size:14px;color:var(--mut);margin:4px 0 10px}
+.tag{display:inline-block;font-size:12px;font-weight:600;padding:1px 8px;border-radius:4px;background:var(--acc);color:var(--bg);margin-left:6px;vertical-align:2px}
+.tag.o{background:none;color:var(--acc);border:1px solid var(--acc)}
+.tg{font:inherit;font-size:14px;color:var(--acc);background:none;border:1px solid var(--line);border-radius:6px;padding:4px 12px;min-height:32px;cursor:pointer}
+.tg:hover,.tg:focus-visible{border-color:var(--acc)}
+.abs{display:grid;grid-template-rows:0fr;transition:grid-template-rows .35s ease}
+.abs>div{overflow:hidden}
+.abs p{margin:10px 0 0;font-size:15px}
+.pub.open .abs{grid-template-rows:1fr}
+</style>
+<section id="publications" class="rv">
+  <h2>Publications</h2>
+  <div class="pub">
+    <h3><a href="https://arxiv.org/abs/2609.13071">Involving before Evolving: A Vision for Trustworthy Enterprise Digital Twin Engineering</a><span class="tag">Award</span></h3>
+    <div class="meta">K. Fiter, <b>A. Lagrou</b>, F. Dervault, B. Oakes · EDTconf 2026, Proceedings of the ACM/IEEE 29th International Conference on Model Driven Engineering Languages and Systems (MODELS)</div>
+    <button class="tg" aria-expanded="false">Summary</button>
+    <div class="abs"><div><p>A vision for building enterprise digital twins that business experts can trust, drawn from industrial experience at Michelin.</p></div></div>
+  </div>
+  <div class="pub">
+    <h3>A Closed-Loop Digital Twin for Permafrost Thawing Experiments<span class="tag o">Journal</span></h3>
+    <div class="meta"><b>A. Lagrou</b>, et al. · Advanced Engineering Informatics (Elsevier), forthcoming</div>
+    <button class="tg" aria-expanded="false">Summary</button>
+    <div class="abs"><div><p>A digital twin that estimates soil temperatures with a finite-element model and a safety monitor, and sends stop or reduce commands to the heater in a permafrost thawing experiment.</p></div></div>
+  </div>
+</section>
+
+<style>
+.proj{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.proj div{border:1px solid var(--line);border-radius:12px;padding:20px;transition:transform .25s,border-color .25s,box-shadow .25s}
+.proj div:hover{transform:translateY(-4px);border-color:var(--acc);box-shadow:0 10px 24px -14px color-mix(in srgb,var(--acc) 60%,transparent)}
+.proj p{margin:8px 0 12px;font-size:15px;color:var(--mut)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{font-size:12px;padding:2px 8px;border-radius:999px;background:var(--soft);color:var(--mut)}
+@media(max-width:640px){.proj{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="projects" class="rv">
+  <h2>Projects</h2>
+  <div class="proj">
+    <div><h3>Enterprise digital twin at Michelin</h3><p>A semantic layer that checks compatibility, substitutability and impact across department data projects, so forecasts built by different teams stay consistent.</p><div class="chips"><span>OML</span><span>SHACL</span><span>SPARQL</span><span>FastAPI</span></div></div>
+    <div><h3>Permafrost thawing digital twin</h3><p>A closed-loop lab twin combining live sensor data, finite-element inversion and autonomous heater control.</p><div class="chips"><span>FEM</span><span>RabbitMQ</span><span>InfluxDB</span><span>Python</span></div></div>
+  </div>
+</section>
+
+<style>
+.tabs{display:flex;gap:6px;margin-bottom:18px;border-bottom:1px solid var(--line)}
+.tabs button{font:inherit;font-size:15px;font-weight:600;background:none;border:0;border-bottom:2px solid transparent;margin-bottom:-1px;padding:10px 6px;min-height:44px;color:var(--mut);cursor:pointer}
+.tabs button[aria-selected=true]{color:var(--ink);border-bottom-color:var(--acc)}
+.panel[hidden]{display:none}
+.entry{display:grid;grid-template-columns:56px minmax(0,1fr);gap:16px;padding:12px 0;animation:up .4s ease both}
+@keyframes up{from{opacity:0;transform:translateY(8px)}}
+.logo{width:56px;height:56px;border-radius:10px;background:var(--soft);border:1px solid var(--line);display:grid;place-items:center;font-weight:700;font-size:13px;color:var(--mut)}
+.entry .d{font-size:14px;color:var(--mut)}
+.entry p{margin:2px 0 0;font-size:15px}
+</style>
+<section id="background" class="rv">
+  <h2>Background</h2>
+  <div class="tabs" role="tablist">
+    <button role="tab" aria-selected="true" aria-controls="p-exp" id="t-exp">Experience</button>
+    <button role="tab" aria-selected="false" aria-controls="p-edu" id="t-edu">Education</button>
+  </div>
+  <div class="panel" id="p-exp" role="tabpanel" aria-labelledby="t-exp">
+    <div class="entry"><div class="logo">M</div><div><h3>Digital Twin &amp; AI Researcher (Mitacs Accelerate intern)</h3><div class="d">Michelin · May 2026 – present · Montréal</div><p>Building an enterprise digital twin to model, predict and support forecast-based business decisions, with a semantic layer that keeps departments' data consistent.</p></div></div>
+    <div class="entry"><div class="logo">O</div><div><h3>Software Engineer</h3><div class="d">Oracle · Aug 2024 – Feb 2025 · Morocco</div><p>Production ML for predictive cash forecasting: a severity-scoring data pipeline and distribution-shift detection with Earth Mover's Distance and KS tests.</p></div></div>
+    <div class="entry"><div class="logo">O</div><div><h3>Research Assistant (intern)</h3><div class="d">Oracle · Feb 2024 – Aug 2024</div><p>Contributed to Distill-C, an LLM distillation framework for NL2SQL; built evaluation tooling and fine-tuned models on synthetic SQL data, with about 40% improvement on complex benchmarks.</p></div></div>
+    <div class="entry"><div class="logo">OCP</div><div><h3>Data Science Intern</h3><div class="d">OCP Group · Jul 2023 – Sep 2023 · Morocco</div><p>Time-series forecasting of industrial energy consumption, deployed on GCP with Docker.</p></div></div>
+    <div class="entry"><div class="logo">MM</div><div><h3>Software Engineer Intern</h3><div class="d">Marsa Maroc · Jul 2022 – Aug 2022 · Morocco</div><p>Backend REST APIs and database design for an internal leave management system.</p></div></div>
+  </div>
+  <div class="panel" id="p-edu" role="tabpanel" aria-labelledby="t-edu" hidden>
+    <div class="entry"><div class="logo">PM</div><div><h3>PhD in Computer Engineering</h3><div class="d">Polytechnique Montréal &amp; Mila · 2026 – present</div><p>Supervisor: Prof. Bentley Oakes. Digital twin interoperability and semantic federation. GPA 4.0/4.0.</p></div></div>
+    <div class="entry"><div class="logo">AIAC</div><div><h3>Higher National Diploma, Computer Engineering</h3><div class="d">Mohammed VI International Academy of Civil Aviation · 2021 – 2024</div></div></div>
+    <div class="entry"><div class="logo">CPGE</div><div><h3>Classes préparatoires aux grandes écoles</h3><div class="d">2019 – 2021</div></div></div>
+  </div>
+</section>
+
+<style>
+.copy{font:inherit;font-size:14px;color:var(--acc);background:none;border:1px solid var(--line);border-radius:6px;padding:4px 12px;min-height:32px;margin-left:8px;cursor:pointer}
+</style>
+<section id="contact" class="rv">
+  <h2>Contact</h2>
+  <p>Department of Computer and Software Engineering<br>Polytechnique Montréal, Montréal, Québec, Canada</p>
+  <p>Email: <a href="mailto:theadil.lagrou@gmail.com" id="em">theadil.lagrou@gmail.com</a> <button class="copy" id="cp">Copy</button></p>
+</section>
+</main>
+
+<style>
+footer{border-top:1px solid var(--line);margin-top:64px;padding:24px 0;font-size:14px;color:var(--mut);text-align:center}
+#up{position:fixed;right:20px;bottom:20px;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--bg);color:var(--ink);font-size:18px;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .3s}
+#up.show{opacity:1;pointer-events:auto}
+#up:hover{border-color:var(--acc);color:var(--acc)}
+</style>
+<footer>© 2026 Adil Lagrou</footer>
+<button id="up" aria-label="Back to top">↑</button>
+
+<script>
+{
+const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+
+// reveal on scroll
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv,#newsList').forEach(el=>io.observe(el));
+document.querySelectorAll('#newsList li').forEach((li,i)=>li.style.transitionDelay=(i*90)+'ms');
+
+// rotating keywords
+const words=['Digital twin interoperability','Semantic federation','Ontology engineering','Formal methods for digital twins','Model-driven engineering'];
+const kw=document.getElementById('kw');let k=0;
+if(!reduce)setInterval(()=>{kw.classList.add('out');setTimeout(()=>{k=(k+1)%words.length;kw.textContent=words[k];kw.classList.remove('out')},350)},2800);
+
+// active nav + progress bar + back to top
+const links=[...document.querySelectorAll('nav .scroll a')];
+const secs=links.map(a=>document.querySelector(a.getAttribute('href')));
+const bar=document.getElementById('bar'),up=document.getElementById('up');
+const onScroll=()=>{
+  const y=scrollY,h=document.documentElement.scrollHeight-innerHeight;
+  bar.style.width=(h>0?y/h*100:0)+'%';
+  up.classList.toggle('show',y>500);
+  let cur=-1;secs.forEach((s,i)=>{if(s&&s.getBoundingClientRect().top<120)cur=i});
+  links.forEach((a,i)=>a.classList.toggle('on',i===cur));
+};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+up.addEventListener('click',()=>scrollTo({top:0,behavior:reduce?'auto':'smooth'}));
+
+// publication summaries
+document.querySelectorAll('.pub .tg').forEach(b=>b.addEventListener('click',()=>{
+  const p=b.closest('.pub'),o=p.classList.toggle('open');
+  b.setAttribute('aria-expanded',o);b.textContent=o?'Hide summary':'Summary';
+}));
+
+// tabs
+const tabs=[...document.querySelectorAll('[role=tab]')];
+tabs.forEach(t=>t.addEventListener('click',()=>{
+  tabs.forEach(x=>{const on=x===t;x.setAttribute('aria-selected',on);document.getElementById(x.getAttribute('aria-controls')).hidden=!on});
+  document.querySelectorAll('#'+t.getAttribute('aria-controls')+' .entry').forEach((e,i)=>{e.style.animation='none';e.offsetHeight;e.style.animation='';e.style.animationDelay=(i*60)+'ms'});
+}));
+document.querySelectorAll('#p-exp .entry').forEach((e,i)=>e.style.animationDelay=(i*60)+'ms');
+
+// copy email
+const cp=document.getElementById('cp');
+cp.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(document.getElementById('em').textContent);cp.textContent='Copied'}catch(e){cp.textContent='Copy failed'}setTimeout(()=>cp.textContent='Copy',1600)});
+}
+</script>
+</body>
+</html>
